@@ -3,9 +3,9 @@
     {
       "identity" : "mpv-build",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/edde746/mpv-build",
+      "location" : "https://github.com/swmarks/mpv-build",
       "state" : {
-        "revision" : "6dbda06021b128b7adc30161bf7870977e575135"
+        "revision" : "a0f7dad327bdf3ad75221d432b681b3850729c14"
       }
     },
     {
